@@ -1,0 +1,15 @@
+# 课程原始数据含购买人编号等明细：只保存在本地，不提交到公开仓库
+data/*.csv
+
+# 含逐笔购买明细的本地输出
+outputs/
+build/
+*.enriched.csv
+
+# Python 缓存和本地虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
